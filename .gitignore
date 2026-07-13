@@ -1,0 +1,39 @@
+<<<<<<< HEAD
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+=======
+data/processed/*.npy
+>>>>>>> 2ce349752f19d5341053cd5197af4a7e43d4bd20
+
+
+# Virtual environment
+.venv/
+venv/
+
+# Model checkpoints
+checkpoints/
+
+# Processed data
+data/processed/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
